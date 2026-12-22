@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <title>UbonOS Pro APT Repository</title>
+  <style>
+    body { font-family: "Noto Sans Thai", system-ui, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; color: #1d1d1f; background: #f5f6fa; }
+    .card { background: #fff; border-radius: 14px; padding: 28px; box-shadow: 0 4px 20px rgba(0,0,0,.06); }
+    h1 { color: #a04273; margin-top: 0; }
+    pre { background: #1e1e2e; color: #cdd6f4; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>UbonOS Pro APT Repository</h1>
+    <p>คลังอัปเดตอย่างเป็นทางการสำหรับ <strong>UbonOS Linux (Debian 13 Trixie)</strong></p>
+    <p>แพ็กเกจหลัก: <code>ubonos-core</code>, <code>ubonos-desktop-tools</code>, <code>ubonos-line-helper</code></p>
+    <h3>วิธีเปิดรับอัปเดตบนเครื่อง UbonOS</h3>
+    <pre>curl -fsSL https://room316ster.github.io/ubonos-repo/ubonos.gpg | sudo tee /etc/apt/keyrings/ubonos.gpg >/dev/null
+curl -fsSL https://room316ster.github.io/ubonos-repo/ubonos.sources | sudo tee /etc/apt/sources.list.d/ubonos.sources >/dev/null
+sudo apt update</pre>
+  </div>
+</body>
+</html>

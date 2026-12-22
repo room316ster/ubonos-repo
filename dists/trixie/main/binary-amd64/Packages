@@ -1,0 +1,50 @@
+Package: ubonos-core
+Version: 1.0.0
+Architecture: all
+Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
+Depends: bash, systemd, procps
+Filename: pool/main/ubonos-core_1.0.0_all.deb
+Size: 11592
+MD5sum: 6f0f08dfb5ee5e4899f4974d2034125e
+SHA1: 5c23da52635720fb3d48a840f387c98adc16ef1c
+SHA256: 3f736d8039e503d4c140c5b962e090cfd64b25837f76aa764bd54e4a36f564e9
+Section: admin
+Priority: optional
+Description: UbonOS Pro Custom Core Settings & Branding
+ Includes ZRAM tuning, non-blocking boot tweaks, Timeshift pre-apt hook,
+ Polkit balanced install rule, LibreOffice Thai defaults, UbonOS branding,
+ and default desktop/template assets.
+
+Package: ubonos-desktop-tools
+Version: 1.0.0
+Architecture: all
+Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
+Depends: python3, python3-pil, python3-pyqt6, tesseract-ocr, tesseract-ocr-tha, poppler-utils
+Filename: pool/main/ubonos-desktop-tools_1.0.0_all.deb
+Size: 55960
+MD5sum: ba199f5de0f75f2169ba3dc5288607cc
+SHA1: ad02f8ed187390d1b37c99ecd4779738d0dada75
+SHA256: bf16043eec47db9b1eefb504fdf7dbb21f5e0d052a6e14ed208f224e0ca43fac
+Section: utils
+Priority: optional
+Description: UbonOS Pro Custom Desktop Tools & ServiceMenus
+ Includes Thai OCR (image/PDF), Quick Convert (Office to PDF / image resize),
+ Thai SmartCard ID Reader, KDE ServiceMenus, and Thai context-menu strings.
+
+Package: ubonos-line-helper
+Version: 1.0.0
+Architecture: all
+Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
+Depends: bash
+Filename: pool/main/ubonos-line-helper_1.0.0_all.deb
+Size: 65272
+MD5sum: a4df73b35f142f5fd3188355f66066e2
+SHA1: f04ae83772a976847bef05ee6e4e325d59b55b6a
+SHA256: 4bcca9ad82d6c894366d9b0c59327bd41ce62fa58e6b0d6690c33fd36d5236f8
+Section: net
+Priority: optional
+Description: UbonOS Multi-User LINE Wrapper & Runtime
+ Provides the lightweight LINE runtime scripts, fontconfig tweaks,
+ launcher icon, and multi-user wrapper for UbonOS. Large Wine runner
+ and prefix template remain in /opt/ubonos-apps/line-linux-helper/.
+

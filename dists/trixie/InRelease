@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Architectures: amd64 all
+Codename: trixie
+Components: main
+Date: Tue, 22 Dec 2026 03:00:01 +0000
+Label: UbonOS Pro Repository
+Origin: UbonOS
+Suite: trixie
+MD5Sum:
+ 3fb662937f7755b89a32a09f927a2a87              155 Release
+ b01a3e4c5a5dbe9976973f5a7033adc9             1996 main/binary-amd64/Packages
+ 2d0f7747adcf53f9b0e52c3c43ccb36b             1034 main/binary-amd64/Packages.gz
+SHA1:
+ 8b1fd548067fa2da9460254fe0fd264a00df23cd              155 Release
+ f193bbada47592680bf3c42d5344120f7d36d11e             1996 main/binary-amd64/Packages
+ bf56e6db1b97b0bd6fe9e525642a631f5041d34d             1034 main/binary-amd64/Packages.gz
+SHA256:
+ 490e61550e21e21c009f6000b223eec32e9ec8c4a100509c04a83210a5179ccd              155 Release
+ 4db8181ab19d802bd4cacf005e011d23b502e45611d92bdb9ce55df8603c084f             1996 main/binary-amd64/Packages
+ ed93030913f5431f3b0747e905a1d3f8cff1358d61fc3da6faf4ee0e92c287d3             1034 main/binary-amd64/Packages.gz
+SHA512:
+ 67a23245e238d16bc146ddc214368c2b7d53fba33e01fee08e33548b0e40c4ea6080cc3eae6c505f6bc6b40463d36fc337be0f06466246f8fb0acab7caecd292              155 Release
+ 7a7dd35fa043f6ac57ceb892de688ddae069ca82522122bedd2817b204119256ecc2e16fa9003bbe361cc488f964279cd346e152a7913fa2ee4753541e3982a1             1996 main/binary-amd64/Packages
+ 4d93c097588e1e654dbc583700bf02c95ec1f091177f86a0ef5cb7de376b5e33cecb4ad27ed7400f6a7327e53d61685a6989b689b57fcd3277a235c15dfa90d9             1034 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iJsEARYIAEMWIQS2xJKrpmGF8OZd8Vj0+X/RsYL5jgUCaynnvCUccm9vbTMxNnN0
+ZXJAdXNlcnMubm9yZXBseS5naXRodWIuY29tAAoJEPT5f9GxgvmOWQUBAK7INjvA
+RSzdSwS3nlH7rS/Jv3XwxqFhenaFVzdDEaxAAQDSLXbExcZ+9utMwXl6MKQYuVC7
+o0w2fUm8vYSgVqx5BA==
+=dttq
+-----END PGP SIGNATURE-----

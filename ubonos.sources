@@ -1,0 +1,5 @@
+Types: deb
+URIs: https://room316ster.github.io/ubonos-repo
+Suites: trixie
+Components: main
+Signed-By: /etc/apt/keyrings/ubonos.gpg
