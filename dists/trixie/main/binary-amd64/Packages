@@ -16,39 +16,41 @@ Description: Download manager
  browser, and downloads videos and torrents.
 
 Package: ubonos-core
-Version: 1.0.1
-Architecture: all
-Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
-Depends: bash, systemd, procps, hyphen-th, mythes-th
-Filename: pool/main/ubonos-core_1.0.1_all.deb
-Size: 11720
-MD5sum: 2f4c153c41dd6fa81027bf564faa15ab
-SHA1: d8aa72af0a5c67d2ddf3d0e1a27efcd06e504fd5
-SHA256: a653c6b12411627090ba099e9616111de9aaa8989c303e572c53e958521ae4b5
-Section: admin
-Priority: optional
-Description: UbonOS Pro Custom Core Settings & Branding
- Includes ZRAM tuning, non-blocking boot tweaks, Timeshift pre-apt hook,
- Polkit balanced install rule, LibreOffice Thai defaults, UbonOS branding,
- and default desktop/template assets.
-
-Package: ubonos-desktop-tools
 Version: 1.0.3
 Architecture: all
 Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
+Depends: bash, systemd, procps, hyphen-th, mythes-th, irqbalance, systemd-resolved
+Filename: pool/main/ubonos-core_1.0.3_all.deb
+Size: 13992
+MD5sum: 81a7247064d7862a029c927483f6c212
+SHA1: fffd6df9974d22feff9dae0948c5bf18cfcb794d
+SHA256: f2e8c508505ec818c5383a97e36f34b5bbd3360c61801e05a18545e01bb14c5c
+Section: admin
+Priority: optional
+Description: UbonOS Pro Custom Core Settings, Performance Tuning & Branding
+ Includes Google TCP BBR, smart I/O schedulers (bfq/mq-deadline/none),
+ ZRAM & dirty-page tuning, local DNS cache, irqbalance, journald size cap,
+ Windows Thai font mapping (TH Sarabun New / Noto Sans Thai), failed-unit
+ fixes (ClamAV timer / ksmbd), Dual-Boot os-prober, Timeshift hook,
+ Polkit rule, LibreOffice Thai defaults, branding, and templates.
+
+Package: ubonos-desktop-tools
+Version: 1.0.4
+Architecture: all
+Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
 Depends: python3, python3-pil, python3-pyqt6, tesseract-ocr, tesseract-ocr-tha, poppler-utils, misterdownloadmanager, yt-dlp
-Filename: pool/main/ubonos-desktop-tools_1.0.3_all.deb
-Size: 72564
-MD5sum: 92b2bb208cea1dc8e32a87e5d25a43a6
-SHA1: 8083dc031da18d00dc83d64a56feb3e63502b8a4
-SHA256: fb22cf7f3fadb3bf3e9946a57ddc3356d2334da32a73a5604a81a67eb8dbe809
+Filename: pool/main/ubonos-desktop-tools_1.0.4_all.deb
+Size: 74308
+MD5sum: 2f3933c88be797a691f17c8b7cd26bca
+SHA1: 62587ade5ec5f1bfe9f8e9a90a7b3a3b5be61bab
+SHA256: 497ebabf540690aa4db8785fccb00bbceecec7d166bdbfeebbf9c6a5aa7b732b
 Section: utils
 Priority: optional
-Description: UbonOS Pro Tools, Install Disk Wizard, Repair Center, Drive D: & MDM
- Includes Friendly First-Time Install Multi-Disk Wizard (plain Thai),
- Multi-Disk Drive D: Manager, Mister Download Manager + yt-dlp,
- UBON OS Repair Center, Thai OCR, Quick Convert, SmartCard ID Reader,
- KDE ServiceMenus, and Thai context-menu strings.
+Description: UbonOS Pro Tools, Update Notifier, Install Wizard, Repair Center & MDM
+ Includes Automatic Update Notifier (APT, VS Code, Flatpak, GitHub releases),
+ Friendly First-Time Install Multi-Disk Wizard, Multi-Disk Drive D: Manager,
+ Mister Download Manager + yt-dlp, UBON OS Repair Center, Thai OCR,
+ Quick Convert, SmartCard ID Reader, KDE ServiceMenus & Thai translations.
 
 Package: ubonos-line-helper
 Version: 1.0.0
@@ -57,9 +59,9 @@ Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
 Depends: bash
 Filename: pool/main/ubonos-line-helper_1.0.0_all.deb
 Size: 65260
-MD5sum: 9c6f67500503adac7fd4fabd773d44a2
-SHA1: 60d1d094ed6b2f2f661960047f466b7e85ee7e6d
-SHA256: 4a871087956c88e2aa5504669e1b0dcb2ba4abaf0ec3dfd213e71f638398d92a
+MD5sum: 6758cbbd77a9bc1b698f50da5e6de14b
+SHA1: ffa17945dee12a44540dec5075f744407dce528a
+SHA256: d998b0f478bce465ebe879d92c310947c14e74967f76544a2f8082f14da2b673
 Section: net
 Priority: optional
 Description: UbonOS Multi-User LINE Wrapper & Runtime
