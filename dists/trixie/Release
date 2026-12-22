@@ -1,23 +1,23 @@
 Architectures: amd64 all
 Codename: trixie
 Components: main
-Date: Tue, 22 Dec 2026 06:18:30 +0000
+Date: Tue, 22 Dec 2026 09:10:29 +0000
 Label: UbonOS Pro Repository
 Origin: UbonOS
 Suite: trixie
 MD5Sum:
- 99666edb496cf36da1078d6c3799a398              155 Release
- 7298ebfcad729cff51b119fc4e48e69f             2018 main/binary-amd64/Packages
- 372b3d2a329198308902621d28baaa97             1056 main/binary-amd64/Packages.gz
+ 92b0e2b8b1e4f67c393d5168be6f319a              155 Release
+ f2787771135d0fb672d5a6bdccf93c36             2099 main/binary-amd64/Packages
+ 686cf1830266472a60366df6983cc359             1108 main/binary-amd64/Packages.gz
 SHA1:
- 12b7b019d6f73e1a79456b6d436a863955897d4c              155 Release
- 5b9963e9e7f0076e799df959297c9ee3c2739428             2018 main/binary-amd64/Packages
- b249923ffcd95de1e809ede7d1295252b2173ef4             1056 main/binary-amd64/Packages.gz
+ 613a1535e6560dae023ca48cdd99c0715224182b              155 Release
+ 3fbebe8b48ae9204d3661049d2c5a34daa62df0e             2099 main/binary-amd64/Packages
+ 8cb39df432f6e5ac00ae3eeaff77151443d9c6de             1108 main/binary-amd64/Packages.gz
 SHA256:
- ca6731959ad4f4170923a67d021864e3ef23d45fc45981bb33934cd0e3b59984              155 Release
- a3eb971f3576c15c2849a6c6cb20607f07e87d8a9547ead2c36eb31f33cf1b20             2018 main/binary-amd64/Packages
- f10dc5bab1f250c6aaa82b178b107dc14ecb36365fc9fa58055c2a40e63d7d0e             1056 main/binary-amd64/Packages.gz
+ c1e9d60b4e08aa4115fcfcc798b46a6e3c1d9b3f52c359cbae19cd665b0348c7              155 Release
+ 0d581272c30022dcb122c9638c85464af93603b913ca6003cbaaae5ead8b82d2             2099 main/binary-amd64/Packages
+ 2388caabe6ab6bd3fd5d9b1a56b81acde004e421dafc9f62fac9c5a0425b74d7             1108 main/binary-amd64/Packages.gz
 SHA512:
- 3a3340c99f106038b7e584404f06017a93c2d7e0d2aaadb022030abda0e72bb5a26ce09ff53e1a090478e3f664e0819474ce4579c79b4c1da8cea9450eeb5c71              155 Release
- 66a40a0e9aae73d38097f225d7c7ad448371396cf39dfb5875d025bd3b1f67fd2210cb2be8b2798f01850f88d355c373ec66c58d0d8e1f86e9c7b7c81586155b             2018 main/binary-amd64/Packages
- b6de1aa90eeef8b1573a1cf75f70c7350c79219ce15dee0a1275978c3a9e4afb574abc0e32f2d085aacd6500bf8a446cf085f15c323ffe428f782638717982a9             1056 main/binary-amd64/Packages.gz
+ 1e28515a4a90e67ae4ae5bb3a6710201cbcf174b4462af5fc7bdd5b4e741c3d3c5bf022e46a3f710dadcb46ad807e772330239df64fac94bfbdbcfad360948e9              155 Release
+ 5dafe1be6362a0d08829f192a4ab7ea592ce186ae7d3bde96a582a83c4011fb1673e12ae80df881a8e1682c0a6e003207fe37850ad66e2e4183e35df75cc38ad             2099 main/binary-amd64/Packages
+ 2d19b4a508e267c477be481a1b0edb604dc5f0a941aeec86ab94f562bbc7a68f4fc899848e4e9a3ee679ba6c2208e4db24f6d93cae7a3fe9cb85a02f39ed293e             1108 main/binary-amd64/Packages.gz

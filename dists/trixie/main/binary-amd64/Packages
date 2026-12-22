@@ -5,9 +5,9 @@ Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
 Depends: bash, systemd, procps, hyphen-th, mythes-th
 Filename: pool/main/ubonos-core_1.0.1_all.deb
 Size: 11720
-MD5sum: e2912fba985932c155e72f354b13c828
-SHA1: d97799c43316741d547f1f3e59fa1c71c97d5418
-SHA256: 1640208c2b88c8d5eef5ffd8e4aac1523c3e414560d59d597e60c7d204a31cef
+MD5sum: d8b391a1c0664a7e56d6e910127c8bb1
+SHA1: 63d338c174f6f40187ae0e20f646f2b37e6afab0
+SHA256: 563d9c2c2c3959f8c57f6cec0f55593a201dc7f502b6c2d894e1d0baa81b9ef3
 Section: admin
 Priority: optional
 Description: UbonOS Pro Custom Core Settings & Branding
@@ -16,20 +16,21 @@ Description: UbonOS Pro Custom Core Settings & Branding
  and default desktop/template assets.
 
 Package: ubonos-desktop-tools
-Version: 1.0.0
+Version: 1.0.1
 Architecture: all
 Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
 Depends: python3, python3-pil, python3-pyqt6, tesseract-ocr, tesseract-ocr-tha, poppler-utils
-Filename: pool/main/ubonos-desktop-tools_1.0.0_all.deb
-Size: 55800
-MD5sum: f97e163f80df5425a7e454ff2b2138c3
-SHA1: 9c363768ca764e81114f1499b9fb72e8ab2ba980
-SHA256: d95564d3404994a336878d31f86f17a12295fdca3d69c5bbba2f7940d0a3c60d
+Filename: pool/main/ubonos-desktop-tools_1.0.1_all.deb
+Size: 62712
+MD5sum: 693c21df0212cddc2203f3982f009379
+SHA1: 60ca38b1a43c5e028fc5394d7af6a2f977efd53c
+SHA256: 04a22fe7ca233ae3d245991a239f3739d546ea78c0c5f415cd5e3c4664c0d568
 Section: utils
 Priority: optional
-Description: UbonOS Pro Custom Desktop Tools & ServiceMenus
- Includes Thai OCR (image/PDF), Quick Convert (Office to PDF / image resize),
- Thai SmartCard ID Reader, KDE ServiceMenus, and Thai context-menu strings.
+Description: UbonOS Pro Custom Desktop Tools, Repair Center & ServiceMenus
+ Includes UBON OS Repair Center (APT, GRUB/Dual-Boot, Timeshift, KDE Plasma,
+ Network/Audio, Disk Health), Thai OCR (image/PDF), Quick Convert, Thai SmartCard
+ ID Reader, KDE ServiceMenus, and Thai context-menu strings.
 
 Package: ubonos-line-helper
 Version: 1.0.0
@@ -38,9 +39,9 @@ Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
 Depends: bash
 Filename: pool/main/ubonos-line-helper_1.0.0_all.deb
 Size: 65260
-MD5sum: a63c04364d37e428ba872a9690005c55
-SHA1: e0824d63d8face76bd99327d695391bdb1e16a95
-SHA256: 7373bdd69945be8234a3fa9b37f5821fe9f82c838903993bc999f3d9b3c27a3b
+MD5sum: 073c61ae4839f4ed99948c3c7fd14e3c
+SHA1: 8549f88f7e86ae18ba179bf4075c2bc73695eb31
+SHA256: 606a6072274672c229c891251319141bfbb0bbc92c10b64ee43402a0c38e2218
 Section: net
 Priority: optional
 Description: UbonOS Multi-User LINE Wrapper & Runtime
