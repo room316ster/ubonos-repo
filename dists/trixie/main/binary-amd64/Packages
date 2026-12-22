@@ -1,3 +1,20 @@
+Package: misterdownloadmanager
+Version: 0.6.1
+Architecture: amd64
+Maintainer: Mister Download Manager <https://github.com/anefzaoui/misterdownloadmanager>
+Depends: libc6 (>= 2.35), libgtk-3-0, libgl1, libegl1, libxkbcommon0, libxkbcommon-x11-0, ca-certificates
+Filename: pool/main/misterdownloadmanager_0.6.1_amd64.deb
+Size: 27603436
+MD5sum: 8502a2d3a2f3b4632c8f1f6023cfae65
+SHA1: 9114beebf7ce171ca70d041bb7f7740d5adf36b7
+SHA256: 5216a9eaac1ff6ba129a7f5e8142a5bb97d0b72c4407d648982a65c3f8e3580c
+Section: net
+Priority: optional
+Homepage: https://github.com/anefzaoui/misterdownloadmanager
+Description: Download manager
+ Speeds up downloads with several connections at once, resumes them, catches them from the
+ browser, and downloads videos and torrents.
+
 Package: ubonos-core
 Version: 1.0.1
 Architecture: all
@@ -5,9 +22,9 @@ Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
 Depends: bash, systemd, procps, hyphen-th, mythes-th
 Filename: pool/main/ubonos-core_1.0.1_all.deb
 Size: 11720
-MD5sum: d8b391a1c0664a7e56d6e910127c8bb1
-SHA1: 63d338c174f6f40187ae0e20f646f2b37e6afab0
-SHA256: 563d9c2c2c3959f8c57f6cec0f55593a201dc7f502b6c2d894e1d0baa81b9ef3
+MD5sum: 2f4c153c41dd6fa81027bf564faa15ab
+SHA1: d8aa72af0a5c67d2ddf3d0e1a27efcd06e504fd5
+SHA256: a653c6b12411627090ba099e9616111de9aaa8989c303e572c53e958521ae4b5
 Section: admin
 Priority: optional
 Description: UbonOS Pro Custom Core Settings & Branding
@@ -16,21 +33,22 @@ Description: UbonOS Pro Custom Core Settings & Branding
  and default desktop/template assets.
 
 Package: ubonos-desktop-tools
-Version: 1.0.1
+Version: 1.0.3
 Architecture: all
 Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
-Depends: python3, python3-pil, python3-pyqt6, tesseract-ocr, tesseract-ocr-tha, poppler-utils
-Filename: pool/main/ubonos-desktop-tools_1.0.1_all.deb
-Size: 62712
-MD5sum: 693c21df0212cddc2203f3982f009379
-SHA1: 60ca38b1a43c5e028fc5394d7af6a2f977efd53c
-SHA256: 04a22fe7ca233ae3d245991a239f3739d546ea78c0c5f415cd5e3c4664c0d568
+Depends: python3, python3-pil, python3-pyqt6, tesseract-ocr, tesseract-ocr-tha, poppler-utils, misterdownloadmanager, yt-dlp
+Filename: pool/main/ubonos-desktop-tools_1.0.3_all.deb
+Size: 72564
+MD5sum: 92b2bb208cea1dc8e32a87e5d25a43a6
+SHA1: 8083dc031da18d00dc83d64a56feb3e63502b8a4
+SHA256: fb22cf7f3fadb3bf3e9946a57ddc3356d2334da32a73a5604a81a67eb8dbe809
 Section: utils
 Priority: optional
-Description: UbonOS Pro Custom Desktop Tools, Repair Center & ServiceMenus
- Includes UBON OS Repair Center (APT, GRUB/Dual-Boot, Timeshift, KDE Plasma,
- Network/Audio, Disk Health), Thai OCR (image/PDF), Quick Convert, Thai SmartCard
- ID Reader, KDE ServiceMenus, and Thai context-menu strings.
+Description: UbonOS Pro Tools, Install Disk Wizard, Repair Center, Drive D: & MDM
+ Includes Friendly First-Time Install Multi-Disk Wizard (plain Thai),
+ Multi-Disk Drive D: Manager, Mister Download Manager + yt-dlp,
+ UBON OS Repair Center, Thai OCR, Quick Convert, SmartCard ID Reader,
+ KDE ServiceMenus, and Thai context-menu strings.
 
 Package: ubonos-line-helper
 Version: 1.0.0
@@ -39,9 +57,9 @@ Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
 Depends: bash
 Filename: pool/main/ubonos-line-helper_1.0.0_all.deb
 Size: 65260
-MD5sum: 073c61ae4839f4ed99948c3c7fd14e3c
-SHA1: 8549f88f7e86ae18ba179bf4075c2bc73695eb31
-SHA256: 606a6072274672c229c891251319141bfbb0bbc92c10b64ee43402a0c38e2218
+MD5sum: 9c6f67500503adac7fd4fabd773d44a2
+SHA1: 60d1d094ed6b2f2f661960047f466b7e85ee7e6d
+SHA256: 4a871087956c88e2aa5504669e1b0dcb2ba4abaf0ec3dfd213e71f638398d92a
 Section: net
 Priority: optional
 Description: UbonOS Multi-User LINE Wrapper & Runtime
