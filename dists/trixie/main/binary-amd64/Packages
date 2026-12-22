@@ -1,13 +1,13 @@
 Package: ubonos-core
-Version: 1.0.0
+Version: 1.0.1
 Architecture: all
 Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
-Depends: bash, systemd, procps
-Filename: pool/main/ubonos-core_1.0.0_all.deb
-Size: 11592
-MD5sum: 6f0f08dfb5ee5e4899f4974d2034125e
-SHA1: 5c23da52635720fb3d48a840f387c98adc16ef1c
-SHA256: 3f736d8039e503d4c140c5b962e090cfd64b25837f76aa764bd54e4a36f564e9
+Depends: bash, systemd, procps, hyphen-th, mythes-th
+Filename: pool/main/ubonos-core_1.0.1_all.deb
+Size: 11720
+MD5sum: e2912fba985932c155e72f354b13c828
+SHA1: d97799c43316741d547f1f3e59fa1c71c97d5418
+SHA256: 1640208c2b88c8d5eef5ffd8e4aac1523c3e414560d59d597e60c7d204a31cef
 Section: admin
 Priority: optional
 Description: UbonOS Pro Custom Core Settings & Branding
@@ -21,10 +21,10 @@ Architecture: all
 Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
 Depends: python3, python3-pil, python3-pyqt6, tesseract-ocr, tesseract-ocr-tha, poppler-utils
 Filename: pool/main/ubonos-desktop-tools_1.0.0_all.deb
-Size: 55960
-MD5sum: ba199f5de0f75f2169ba3dc5288607cc
-SHA1: ad02f8ed187390d1b37c99ecd4779738d0dada75
-SHA256: bf16043eec47db9b1eefb504fdf7dbb21f5e0d052a6e14ed208f224e0ca43fac
+Size: 55800
+MD5sum: f97e163f80df5425a7e454ff2b2138c3
+SHA1: 9c363768ca764e81114f1499b9fb72e8ab2ba980
+SHA256: d95564d3404994a336878d31f86f17a12295fdca3d69c5bbba2f7940d0a3c60d
 Section: utils
 Priority: optional
 Description: UbonOS Pro Custom Desktop Tools & ServiceMenus
@@ -37,10 +37,10 @@ Architecture: all
 Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
 Depends: bash
 Filename: pool/main/ubonos-line-helper_1.0.0_all.deb
-Size: 65272
-MD5sum: a4df73b35f142f5fd3188355f66066e2
-SHA1: f04ae83772a976847bef05ee6e4e325d59b55b6a
-SHA256: 4bcca9ad82d6c894366d9b0c59327bd41ce62fa58e6b0d6690c33fd36d5236f8
+Size: 65260
+MD5sum: a63c04364d37e428ba872a9690005c55
+SHA1: e0824d63d8face76bd99327d695391bdb1e16a95
+SHA256: 7373bdd69945be8234a3fa9b37f5821fe9f82c838903993bc999f3d9b3c27a3b
 Section: net
 Priority: optional
 Description: UbonOS Multi-User LINE Wrapper & Runtime
