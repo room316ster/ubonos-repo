@@ -4,31 +4,31 @@ Hash: SHA256
 Architectures: amd64 all
 Codename: trixie
 Components: main
-Date: Tue, 22 Dec 2026 09:46:39 +0000
+Date: Wed, 23 Dec 2026 06:41:36 +0000
 Label: UbonOS Pro Repository
 Origin: UbonOS
 Suite: trixie
 MD5Sum:
- f50d5bb43990dc5c547dbca3e42cef94              155 Release
- c334c21ecd33b7aa07a96a8c725c564c             3190 main/binary-amd64/Packages
- 116453cdb4064d842fd00a074fce010b             1639 main/binary-amd64/Packages.gz
+ 5c65f66deb986145132ba816fcbfad1e              155 Release
+ c5acedda32a9ce005980c2705818fb6c             4105 main/binary-amd64/Packages
+ 7334d027b8c15bf3c3179cb6ce6fe775             2010 main/binary-amd64/Packages.gz
 SHA1:
- fd865495bf073d869db1e8d00c9a684e3e3b2179              155 Release
- b85513f8543331984c68b69be2053f1fe540eb1f             3190 main/binary-amd64/Packages
- b3f3a7b6bf62811bb2856d768a903416fce21840             1639 main/binary-amd64/Packages.gz
+ b525f0b3f37fb3aec1f7a56fee9ec581f864671c              155 Release
+ bbdbe62af62e2652aa94be60f8d43a329cfbb482             4105 main/binary-amd64/Packages
+ bcf7abb76c0008971f06253606337221e83233bc             2010 main/binary-amd64/Packages.gz
 SHA256:
- 1c5f23fd133ada701ea6f975dec741ed45bb42210bf8a4c31226294fd08c4e82              155 Release
- 2ca301119fb6ad9d247207a79b2e8f5af972c350593018f0d921d5e7793631ca             3190 main/binary-amd64/Packages
- 98e1a9569a855956c120cad1ce30f2bb469d49359e5d5e24c963d0e07d859f9f             1639 main/binary-amd64/Packages.gz
+ e6e1defff3fbf30dbc02bfde0ade80e6e027a3c2e867194e25ad7c5df72bce01              155 Release
+ a0c12d272dbaf939e3c2b277e9d63c00bc00740eff2a7c52be9d0ed8ab17d168             4105 main/binary-amd64/Packages
+ 10c2374a27142ac0c8cbf800f63189bec7e3fe13b34431d33d863a544ae4e2fd             2010 main/binary-amd64/Packages.gz
 SHA512:
- 30fccedc45b0e2815555c9c4626d3d65a750be347fec0162885a05b4a03c8ddce58fae31dabf71f695c15dce555018aa4a9911c4262541f9b00eca5cc21cdc7a              155 Release
- d95bc3454b26930fa92454cfb39723d9a92c07d8eae815ea1e4c4fec49b89e05c14a7e5ae96f0f032d8498f49bf11886074feeba28b891bf6b17b97eeba57aa6             3190 main/binary-amd64/Packages
- e0db14946f709bb5e503b09fa49635ed8f288d4053a7daeeff2eee818e2a897bf1708e0afa2b0a67247873f39684dd4fe39e9c6288d3b5006230d14f98e98905             1639 main/binary-amd64/Packages.gz
+ 68e7c63083b3656503e6b2b7f220396c46a58df48e6d23338941b50b016fd3a13f46e5d5f20cbed650f96974f59e6932c6490d2dff47837ef7a2ecc53fa39505              155 Release
+ affd1ef8528997130f2faaacc49c90246f328144c08e4c828676a91d63fc3f44926f87fdb345876a494375f05bda15f3cc1f9f755836e901da698867c91c6126             4105 main/binary-amd64/Packages
+ f6aab7ba97bba3cbeba81dc19cade8cdc2543956794c5a621b6092431af271b683e95d5bea98ff6148c89edd35d93a8e0893dd920e01c8733e896e8af057e94c             2010 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJsEARYIAEMWIQS2xJKrpmGF8OZd8Vj0+X/RsYL5jgUCaypHEiUccm9vbTMxNnN0
-ZXJAdXNlcnMubm9yZXBseS5naXRodWIuY29tAAoJEPT5f9GxgvmOm3AA/0Y+CJc1
-yOW6Xq8AD7jolIL2mQWBFdZge2J8BSowQO6OAQDWG6uSTVSyGEu3KWjjIMLYR93f
-TF0N31IbKX54mT6oBQ==
-=pLXy
+iJsEARYIAEMWIQS2xJKrpmGF8OZd8Vj0+X/RsYL5jgUCayttKCUccm9vbTMxNnN0
+ZXJAdXNlcnMubm9yZXBseS5naXRodWIuY29tAAoJEPT5f9GxgvmO+nUA/j03EXY8
+ldiYt1/0TWf+w/cc9dGvboGWklb445EG1QtHAP9+HJIhSKH8BdnE1nnj3yubXqHU
+ZwK4v0U/qFOPpXsdCQ==
+=7FRu
 -----END PGP SIGNATURE-----

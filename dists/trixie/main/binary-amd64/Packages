@@ -16,15 +16,15 @@ Description: Download manager
  browser, and downloads videos and torrents.
 
 Package: ubonos-core
-Version: 1.0.3
+Version: 1.0.5
 Architecture: all
 Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
-Depends: bash, systemd, procps, hyphen-th, mythes-th, irqbalance, systemd-resolved
-Filename: pool/main/ubonos-core_1.0.3_all.deb
-Size: 13992
-MD5sum: 81a7247064d7862a029c927483f6c212
-SHA1: fffd6df9974d22feff9dae0948c5bf18cfcb794d
-SHA256: f2e8c508505ec818c5383a97e36f34b5bbd3360c61801e05a18545e01bb14c5c
+Depends: bash, systemd, procps, hyphen-th, mythes-th, irqbalance, systemd-resolved, ripgrep, fd-find, bat, eza, zoxide, btm, du-dust
+Filename: pool/main/ubonos-core_1.0.5_all.deb
+Size: 14412
+MD5sum: 421d4884ceba15886284adb05551fc54
+SHA1: 14e015296308efef2f701dd5a6b23a5a93825030
+SHA256: 3fbec536f0705f76bf54916062d8898e17b58fc28566f55c1526399fdbe9a22b
 Section: admin
 Priority: optional
 Description: UbonOS Pro Custom Core Settings, Performance Tuning & Branding
@@ -32,25 +32,27 @@ Description: UbonOS Pro Custom Core Settings, Performance Tuning & Branding
  ZRAM & dirty-page tuning, local DNS cache, irqbalance, journald size cap,
  Windows Thai font mapping (TH Sarabun New / Noto Sans Thai), failed-unit
  fixes (ClamAV timer / ksmbd), Dual-Boot os-prober, Timeshift hook,
- Polkit rule, LibreOffice Thai defaults, branding, and templates.
+ Polkit rule, LibreOffice Thai defaults, branding, templates, and modern
+ Rust CLI utilities (ripgrep, fd, bat, eza, zoxide, btm, dust).
 
 Package: ubonos-desktop-tools
-Version: 1.0.4
+Version: 1.0.5
 Architecture: all
 Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
-Depends: python3, python3-pil, python3-pyqt6, tesseract-ocr, tesseract-ocr-tha, poppler-utils, misterdownloadmanager, yt-dlp
-Filename: pool/main/ubonos-desktop-tools_1.0.4_all.deb
-Size: 74308
-MD5sum: 2f3933c88be797a691f17c8b7cd26bca
-SHA1: 62587ade5ec5f1bfe9f8e9a90a7b3a3b5be61bab
-SHA256: 497ebabf540690aa4db8785fccb00bbceecec7d166bdbfeebbf9c6a5aa7b732b
+Depends: python3, python3-pil, python3-pyqt6, tesseract-ocr, tesseract-ocr-tha, poppler-utils, misterdownloadmanager, yt-dlp, ubonos-rust-tools
+Filename: pool/main/ubonos-desktop-tools_1.0.5_all.deb
+Size: 74352
+MD5sum: d40d3f1d6ef0420dd554e6f868e51f89
+SHA1: 34c3b700546c2541292e3781ee4933c419d9aeee
+SHA256: 807d6b37a7d026d01461f337fc429bfd9db51143a74a08c2069e48e4f64b094d
 Section: utils
 Priority: optional
 Description: UbonOS Pro Tools, Update Notifier, Install Wizard, Repair Center & MDM
  Includes Automatic Update Notifier (APT, VS Code, Flatpak, GitHub releases),
  Friendly First-Time Install Multi-Disk Wizard, Multi-Disk Drive D: Manager,
  Mister Download Manager + yt-dlp, UBON OS Repair Center, Thai OCR,
- Quick Convert, SmartCard ID Reader, KDE ServiceMenus & Thai translations.
+ Quick Convert, SmartCard ID Reader, KDE ServiceMenus, Thai translations,
+ and native Rust utilities (ubon-syshealth, ubon-disk-scan).
 
 Package: ubonos-line-helper
 Version: 1.0.0
@@ -59,13 +61,30 @@ Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
 Depends: bash
 Filename: pool/main/ubonos-line-helper_1.0.0_all.deb
 Size: 65260
-MD5sum: 6758cbbd77a9bc1b698f50da5e6de14b
-SHA1: ffa17945dee12a44540dec5075f744407dce528a
-SHA256: d998b0f478bce465ebe879d92c310947c14e74967f76544a2f8082f14da2b673
+MD5sum: aec451fc8ba05ce40318c153c195f961
+SHA1: 5dd3c5bb31b8c758e3215a4dec82824eeea3c6db
+SHA256: ad14e9cf4dee7795c5e5b3f787170062a7a6e2647e2e77422f5cd75ec51501ec
 Section: net
 Priority: optional
 Description: UbonOS Multi-User LINE Wrapper & Runtime
  Provides the lightweight LINE runtime scripts, fontconfig tweaks,
  launcher icon, and multi-user wrapper for UbonOS. Large Wine runner
  and prefix template remain in /opt/ubonos-apps/line-linux-helper/.
+
+Package: ubonos-rust-tools
+Version: 1.0.0
+Architecture: amd64
+Maintainer: UbonOS Team <room316ster@users.noreply.github.com>
+Depends: libc6, systemd, coreutils
+Filename: pool/main/ubonos-rust-tools_1.0.0_amd64.deb
+Size: 260336
+MD5sum: d7326756b5072c11c532d857234072d4
+SHA1: 9f6c3eb19d4f79909aed7e724a333be642216007
+SHA256: bf40a46422a9607eff4622dcff1becae4def676634b594dbe15177aa588ae3ec
+Section: utils
+Priority: optional
+Description: UbonOS Native Rust System Health & Fast Disk Analyzer
+ Zero-dependency native Rust binaries built for UbonOS Pro:
+ - ubon-syshealth: millisecond-startup system health & tuning diagnostics (Thai + JSON)
+ - ubon-disk-scan: parallel multi-threaded disk space analyzer (Thai + JSON)
 
